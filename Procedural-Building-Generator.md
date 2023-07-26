@@ -12,8 +12,8 @@ Specs
 ### Questions from team:
 * Who is going to use the generator? **A: Me! and team members who use UE5 now to make buildings manually.**
 * How much of control do we need? **A: See above for parameters.  Build a list and press "Create Building".**
-* Are we going for Low, Mid or High poly models?  **A: tbd **
-* How is the "overtime damage and decay" done in UE?  **A: tbd **
-* Is the inside of the building also needed to be generated?   **A: tbd **
-* What is the preferred final file format?   **A: tbd **
-* Would we do git for this project as well?  **A: tbd **
+* Are we going for Low, Mid or High poly models?  **A: always HIGH (film-quality UE5 renders needed) **
+* How is the "overtime damage and decay" done in UE?  **A: Manually by a contractor in UE5 **
+* Is the inside of the building also needed to be generated?   **A: could be an editable shell for v1.0, but yes **
+* What is the preferred final file format?   **A: 1) UE5 blueprint, 2) Blender model **
+* Would we do git for this project as well?  **A: yes **
