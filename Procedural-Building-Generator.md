@@ -6,5 +6,5 @@ We need an edit-time (not real-time) building generator added to our UE5 project
 Specs
 * Installs new functionality into UE5 editor for this project
 * Given a set of parameters {year, type, width, height, number of floors, random seed?} produce realistic 3D models of buildings
-* Start with: {1660, residence, [5-7m wide](https://g.co/bard/share/b9913e173f05), 15-20m deep, 1-4 stories (3-12m high)}
+* Start with: {year=1660, type=residence, width=[5-7m](https://g.co/bard/share/b9913e173f05), depth=[15-20m](https://g.co/bard/share/b9913e173f05), 1-4 stories (3-12m high)}
 * Buildings generated should be further editable in UE5 (i.e. adding aging, interiors, etc.)
