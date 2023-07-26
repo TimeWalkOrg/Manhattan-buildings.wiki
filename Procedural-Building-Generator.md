@@ -16,4 +16,4 @@ Specs
 * How is the "overtime damage and decay" done in UE?  **A: Manually by a contractor in UE5 **
 * Is the inside of the building also needed to be generated?   **A: could be an editable shell for v1.0, but yes **
 * What is the preferred final file format?   **A: 1) UE5 blueprint, 2) Blender model **
-* Would we do git for this project as well?  **A: yes **
+* Would we do git for this project as well?  **A: [yes](https://github.com/TimeWalkOrg/Manhattan-buildings/wiki) **
