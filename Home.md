@@ -1,1 +1,6 @@
-Welcome to the Manhattan-buildings wiki!
+# Overview
+This repo is focused on collecting realistic UE5 (or Blender) models of the ~350 buildings in New Amsterdam as of 1660 -- a peak year of the city's Dutch era.  1660 is also the date of the most detailed New Amsterdam map (the [Castello Plan](https://en.wikipedia.org/wiki/Castello_Plan)) of the era.  It is 4 years before the [British take over the city](https://en.wikipedia.org/wiki/Conquest_of_New_Netherland) and rename it "New York".
+
+* Procedural building generator
+* 1660 buildings
+* reference paintings and photographs
